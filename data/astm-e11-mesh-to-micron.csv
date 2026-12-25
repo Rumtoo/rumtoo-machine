@@ -1,0 +1,25 @@
+astm_mesh,astm_e11_um,old_us_std_1961_um,opening_mm,opening_in,typical_plastic_recycling_use
+10,2000,2000,2.000,0.0787,Coarse granulator / chip pre-feed
+12,1700,1680,1.700,0.0669,Coarse flake & heavy shred pre-sizing
+14,1400,1410,1.400,0.0551,Pre-grinding feed for compounding
+16,1180,1190,1.180,0.0465,Heavy compounding / extrusion pre-size
+18,1000,1000,1.000,0.0394,1.0 mm nominal pellet / coarse powder
+20,850,841,0.850,0.0335,PVC pipe/profile rework coarse cut
+25,710,707,0.710,0.0280,Thick-wall PVC rework & carpet backing
+30,600,595,0.600,0.0236,PVC pipe/window profile compounding
+35,500,500,0.500,0.0197,"Standard rotomolding (tanks, large parts)"
+40,425,420,0.425,0.0167,PE/HDPE rotomolding & PVC dry blend
+45,355,354,0.355,0.0140,"Rotomolding kayaks, coolers & sports parts"
+50,300,297,0.300,0.0118,Fine rotomolding & pickleball/shell powder
+60,250,250,0.250,0.0098,High-finish rotomolding & masterbatch
+70,212,210,0.212,0.0083,Fine masterbatch & additive carriers
+80,180,177,0.180,0.0071,Powder coating & PM-800 fine limit
+100,150,149,0.150,0.0059,Fine PVC foam board & surface coating
+120,125,125,0.125,0.0049,Ultra-fine coating (PM-400/600 upper limit)
+140,106,105,0.106,0.0042,Specialty chemical/adhesive powders
+170,90,88,0.090,0.0035,Specialty polymer additives
+200,75,74,0.075,0.0030,Ultra-fine filler / cryogenic grinding
+230,63,63,0.063,0.0025,High-precision additive & SLS feedstock
+270,53,53,0.053,0.0021,Lab / cryogenic specialty powder
+325,45,44,0.045,0.0018,Fine micronized coating / lab sieve
+400,38,37,0.038,0.0015,Ultra-fine lab sieve / pigment control

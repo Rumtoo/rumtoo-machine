@@ -1,0 +1,32 @@
+salt,wt_percent_anhydrous,density_20c_g_cm3,source_note
+NaCl,0.0,0.9982,Pure water at 20 C
+NaCl,1.0,1.0053,CRC / Engineering ToolBox
+NaCl,2.0,1.0125,CRC / Engineering ToolBox
+NaCl,4.0,1.0268,CRC / Engineering ToolBox
+NaCl,8.0,1.0559,CRC / Engineering ToolBox
+NaCl,12.0,1.0857,CRC / Engineering ToolBox
+NaCl,16.0,1.1162,CRC / Engineering ToolBox
+NaCl,20.0,1.1478,CRC / Engineering ToolBox
+NaCl,22.0,1.1640,CRC / Engineering ToolBox
+NaCl,24.0,1.1804,CRC / Engineering ToolBox
+NaCl,26.0,1.1972,Near 20 C saturation (~26.4 wt% ~1.200)
+CaCl2,0.0,0.9982,Pure water at 20 C
+CaCl2,5.0,1.0401,Anhydrous basis @ 20 C
+CaCl2,10.0,1.0835,Anhydrous basis @ 20 C
+CaCl2,15.0,1.1296,Anhydrous basis @ 20 C
+CaCl2,20.0,1.1775,Anhydrous basis @ 20 C
+CaCl2,25.0,1.2280,Anhydrous basis @ 20 C
+CaCl2,30.0,1.2816,Anhydrous basis @ 20 C
+CaCl2,35.0,1.3370,Anhydrous basis @ 20 C
+CaCl2,40.0,1.3960,Anhydrous basis @ 20 C; verify with hydrometer
+ZnCl2,0.0,0.9982,Pure water at 20 C
+ZnCl2,2.0,1.0167,Lab / specialty only (corrosive)
+ZnCl2,4.0,1.0350,Lab / specialty only (corrosive)
+ZnCl2,8.0,1.0715,Lab / specialty only (corrosive)
+ZnCl2,12.0,1.1085,Lab / specialty only (corrosive)
+ZnCl2,16.0,1.1468,Lab / specialty only (corrosive)
+ZnCl2,20.0,1.1866,Lab / specialty only (corrosive)
+ZnCl2,30.0,1.2928,Lab / specialty only (corrosive)
+ZnCl2,40.0,1.4173,Lab / specialty only (corrosive)
+ZnCl2,50.0,1.5681,Lab / specialty only (corrosive)
+ZnCl2,60.0,1.7490,Lab / specialty only (corrosive)

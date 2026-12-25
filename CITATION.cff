@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Plastic Recycling Engineering Data & Tools"
+message: "If you use these reference tables or CLI utilities in technical docs or research, please cite this repository."
+type: dataset
+authors:
+  - name: "Rumtoo Machinery Engineering Team"
+repository-code: "https://github.com/Rumtoo/rumtoo-machine"
+url: "https://www.rumtoo.com/plastic-recycling-calculators/"
+license: MIT
+keywords:
+  - plastic recycling
+  - density separation
+  - sink-float
+  - brine dosing
+  - astm e11
+  - mesh to micron
+  - polymer sorting

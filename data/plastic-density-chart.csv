@@ -1,0 +1,20 @@
+id,material,ric_code,density_min_g_cm3,density_max_g_cm3,in_water_20c,category,engineering_note
+eps,EPS Foam (Expanded PS),6,0.01,0.05,FLOATS,foam,Mostly trapped air; floats high on water.
+pp,PP (Polypropylene),5,0.90,0.92,FLOATS,polyolefin,Unfilled virgin range; standard floater.
+ldpe,LDPE / LLDPE,4,0.91,0.93,FLOATS,polyolefin,Film and flexible packaging polyolefin.
+hdpe,HDPE,2,0.94,0.97,FLOATS,polyolefin,"Caps, bottles, drums, and pipe resin."
+ps,"PS (Polystyrene, solid)",6,1.04,1.07,SINKS,styrenic,Sinks just below 1.05; watch trapped air.
+hips,HIPS,6,1.04,1.06,SINKS,styrenic,Common WEEE/appliance resin; overlaps ABS.
+abs,ABS,7,1.04,1.07,SINKS,styrenic,"Overlaps PS/HIPS. FR-ABS (WEEE housings) climbs to 1.15-1.25 g/cm3."
+pp_talc20,PP + 20% Talc (Filled),5,1.04,1.07,SINKS,filled,Filler pushes PP above plain water (1.00).
+pp_gf30,PP + 30% Glass Fiber,5,1.12,1.18,SINKS,filled,Heavy automotive grade; sinks in plain water.
+pa6,PA6 / PA66 (Nylon),7,1.13,1.15,SINKS,engineering,Hygroscopic; density shifts with moisture uptake.
+pmma,PMMA (Acrylic),7,1.17,1.20,SINKS,engineering,Clear optical sheet and tail-light lenses.
+pc,PC (Polycarbonate),7,1.20,1.22,SINKS,engineering,Dense transparent engineering polymer.
+pu,"PU (Polyurethane, solid)",7,1.20,1.26,SINKS,engineering,Rigid solid PU range; TPU/cast elastomers can drop to 1.10-1.20 g/cm3.
+epdm,EPDM Rubber (Gaskets),-,0.86,1.35,OVERLAPS,elastomer,Wide range due to carbon black & oil fillers.
+silicone,Silicone Rubber,-,1.10,1.35,SINKS,elastomer,Typical grade; heavily silica-filled grades can reach ~1.50 g/cm3.
+pvc,PVC (Rigid),3,1.30,1.45,SINKS,heavy,Overlaps PET; CaCO3-filled uPVC window profiles often reach 1.45-1.55+ g/cm3.
+pet,PET,1,1.34,1.39,SINKS,heavy,Sinks cleanly below PP/PE caps in plain water.
+pom,POM (Acetal),7,1.41,1.43,SINKS,heavy,Dense engineering plastic; gears & clips.
+ptfe,PTFE (Teflon),-,2.10,2.20,SINKS,heavy,Ultra-dense fluoropolymer; sinks rapidly.
